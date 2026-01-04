@@ -65,7 +65,7 @@ function resume_header() {
         <div>
           <div>
             <img
-              src={photo2}
+              src={`${process.env.PUBLIC_URL}/photos/photo2.jpg`}
               alt="Profile photo"
               style={{ maxWidth: 250, align: "center" }}
             />
