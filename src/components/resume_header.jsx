@@ -1,3 +1,6 @@
+import photo1 from "/public/photos/photo1.jpg";
+import photo2 from "/public/photos/photo2.jpg";
+import photo3 from "/public/photos/photo3.jpg";
 const professionalSummary = `
 I'm a results-oriented MySQL Database Administrator with over 4 years of hands-on experience in ensuring that mission-critical database systems are always available, secure, and performing at their best. I have a solid track record in designing strong database architectures, monitoring tasks, leading intricate migration and optimization projects.
 `;
@@ -62,7 +65,7 @@ function resume_header() {
         <div>
           <div>
             <img
-              src="/public/photos/photo2.jpg"
+              src={photo2}
               alt="Profile photo"
               style={{ maxWidth: 250, align: "center" }}
             />
